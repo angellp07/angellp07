@@ -4,7 +4,7 @@ Material
 
 <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre mi.
 
-Futuro Tenico en Administración de Sistemas en Red.
+Técnico en Administración de Sistemas en Red.
 
 - 🎓 &nbsp; Actualmente estudiante de un ciclo formativo superior llamado ASIR.
 - 🌱 &nbsp; Resoluciones de incidencias, Administrador de red y Programador en python.
